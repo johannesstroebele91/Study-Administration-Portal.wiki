@@ -1,8 +1,11 @@
 _This design mockup was created with Balsamiq_
+
+# 1. Login
+
+# 2. Homepage
+
 Exam Registration Verification
 Exam Registration
-Homepage
-Login
 Registered Exams
 
 ![Exam Registration Verification](https://user-images.githubusercontent.com/33202527/84707762-954fa480-af5f-11ea-8f30-13637dd9c57f.png)
