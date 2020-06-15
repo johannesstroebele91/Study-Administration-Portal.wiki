@@ -1,4 +1,4 @@
-** Table of Contents**
+**Table of Contents**
 - [1. Supporting material](#1-supporting-material)
 - [2. Target Group](#2-target-group)
 - [3. User Needs (=Features List)](#3-user-needs---features-list-)
