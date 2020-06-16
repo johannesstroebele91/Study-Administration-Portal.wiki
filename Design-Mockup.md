@@ -12,5 +12,5 @@ _This design mockup was created with Balsamiq_
 # 4. Exam Registration
 ![Exam Registration](https://user-images.githubusercontent.com/33202527/84757977-22791480-afc5-11ea-8e0b-965e372f11a6.png)
 
-# 5. Exam Registration Verification
+# 5. Exam Registration (Modal for Verification)
 ![Exam Registration Verification](https://user-images.githubusercontent.com/33202527/84757972-2016ba80-afc5-11ea-8230-728ceb2912be.png)
