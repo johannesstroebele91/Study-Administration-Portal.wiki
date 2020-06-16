@@ -1,19 +1,23 @@
 _This design mockup was created with Balsamiq. The clickable prototype can be viewed and tested via this link: [https://balsamiq.cloud/s407lrv/prec0if](https://balsamiq.cloud/s407lrv/prec0if)_
 
-# 1. Login
+# 1. Information Architecture
+![image](https://user-images.githubusercontent.com/33202527/84774056-932c2b00-afdd-11ea-951f-95fb29287e9b.png)
+
+# 2. Webpages
+## 2.1. Login
 ![Login](https://user-images.githubusercontent.com/33202527/84772159-d507a200-afda-11ea-882e-de593d74929a.png)
 
-# 2. Dashboard
+## 2.2. Dashboard
 ![Dashboard](https://user-images.githubusercontent.com/33202527/84772139-d042ee00-afda-11ea-94d2-e3d72c8fe0c5.png)
 
-# 3. Navigation for Dashboard (not a real page)
+## 2.3. Navigation for Dashboard (not a real page)
 ![Navigation](https://user-images.githubusercontent.com/33202527/84773370-9a9f0480-afdc-11ea-9614-f182376dbc65.png)
 
-# 4. Exams
+## 2.4. Exams
 ![Exams](https://user-images.githubusercontent.com/33202527/84772157-d3d67500-afda-11ea-81f9-95196a78fcdf.png)
 
-# 5. Exam Registration
+## 2.5. Exam Registration
 ![Exam Registration](https://user-images.githubusercontent.com/33202527/84772154-d33dde80-afda-11ea-8c5b-1d0fe283614b.png)
 
-# 6. Exam Registration (Modal for Verification)
+## 2.6. Exam Registration (Modal for Verification)
 ![Exam Registration Verification](https://user-images.githubusercontent.com/33202527/84772151-d2a54800-afda-11ea-8f14-c2784850fa18.png)
