@@ -1,9 +1,11 @@
 _This design mockup was created with Balsamiq. The clickable prototype can be viewed and tested via this link: [https://balsamiq.cloud/s407lrv/prec0if](https://balsamiq.cloud/s407lrv/prec0if)_
 
 # 1. Information Architecture
+_This is the hierachy for the web application_
 ![image](https://user-images.githubusercontent.com/33202527/84774056-932c2b00-afdd-11ea-951f-95fb29287e9b.png)
 
 # 2. Webpages
+_As specified in the information architecture, these are the following pages_
 ## 2.1. Login
 ![Login](https://user-images.githubusercontent.com/33202527/84772159-d507a200-afda-11ea-882e-de593d74929a.png)
 
