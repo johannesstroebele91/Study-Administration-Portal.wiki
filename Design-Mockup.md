@@ -5,6 +5,7 @@ _This design mockup was created with Balsamiq. The clickable prototype can be vi
 
 # 2. Dashboard
 _The user can view the study progress and the most recent notifications on the dashboard. Further, the navigation menu can be opened._
+
 ![Dashboard](https://user-images.githubusercontent.com/33202527/84772139-d042ee00-afda-11ea-94d2-e3d72c8fe0c5.png)
 
 # 3. Navigation for Dashboard
