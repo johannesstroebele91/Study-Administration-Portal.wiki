@@ -20,14 +20,16 @@ _The collected results from the research were gathered and categorized using mod
 
 ## 3.1. Ease of use
 * **Mandatory**: create a layout that adapt itself to the user's screen size to make it easier for students to view and use the exam registration page on table and especially mobile devices (selectadequate breakpoints for desktop, tablet, and mobile devices)
-* **Mandatory**: simplify the structure of the page and remove unecessary elements to make it easier for users to find their way around the page
-* **Optional**: optimize the information architecture of the whole portal to make it easier to access the exam registration page among others
+* **Mandatory**: simplify the exams page's structure and remove unecessary elements to make it easier for users to understand and find their way around the page
+* **Optional**: implement a mobile navigation menu
+* **Optional**: optimize the information architecture (and the navigation respectively) of the whole portal to make it easier to access the exam registration page
+
 
 ## 3.1. Usefullness
 * **Mandatory**: insert "arrows that point down" next to umbrella terms to indicate that more content can be expandable
 * **Mandatory**: allow to register multiple exams simultaneously via checkboxes
 
 # 4. Design Concept
-# 4.1. Typography
-# 4.2. Colours
-# 4.3. Design Style
+## 4.1. Typography
+## 4.2. Colours
+## 4.3. Design Style
