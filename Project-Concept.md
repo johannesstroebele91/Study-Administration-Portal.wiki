@@ -29,6 +29,10 @@ _The collected results from the research were gathered and categorized using mod
 * **Mandatory**: insert "arrows that point down" next to umbrella terms to indicate that more content can be expandable
 * **Mandatory**: allow to register multiple exams simultaneously via checkboxes
 
+# 5. Information Architecture
+_This is the hierachy for the web application_
+![image](https://user-images.githubusercontent.com/33202527/84774056-932c2b00-afdd-11ea-951f-95fb29287e9b.png)
+
 # 4. Design Concept
 ## 4.1. Typography
 ## 4.2. Colours
