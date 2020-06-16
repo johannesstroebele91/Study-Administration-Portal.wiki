@@ -6,8 +6,8 @@ _This design mockup was created with Balsamiq. The clickable prototype can be vi
 # 2. Dashboard
 ![Dashboard](https://user-images.githubusercontent.com/33202527/84772139-d042ee00-afda-11ea-94d2-e3d72c8fe0c5.png)
 
-# 3. Navigation
-![Navigation](https://user-images.githubusercontent.com/33202527/84772161-d5a03880-afda-11ea-8d90-bfa41370b7cb.png)
+# 3. Navigation for Dashboard (not a real page)
+![Navigation](https://user-images.githubusercontent.com/33202527/84773370-9a9f0480-afdc-11ea-9614-f182376dbc65.png)
 
 # 4. Exams
 ![Exams](https://user-images.githubusercontent.com/33202527/84772157-d3d67500-afda-11ea-81f9-95196a78fcdf.png)
