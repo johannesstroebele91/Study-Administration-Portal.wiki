@@ -21,4 +21,5 @@ _The additional exams that the user wants to register can be selected via the ch
 
 # 6. Exam Registration (Modal for Verification)
 _Clicking the button "Register bindingly" will redirect the user to the "Exams" page_
+
 ![Exam Registration Verification](https://user-images.githubusercontent.com/33202527/84772151-d2a54800-afda-11ea-8f14-c2784850fa18.png)
