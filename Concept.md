@@ -2,8 +2,7 @@
 - [1. Supporting material](#1-supporting-material)
 - [2. Target Group](#2-target-group)
 - [3. User Needs (=Features List)](#3-user-needs---features-list-)
-- [4. Information Architecture](#4-information-architecture)
-- [5. Design Concept](#5-design-concept)
+- [4. Design Concept](#4-design-concept)
 
 # 1. Supporting material
 _Due to data protection laws, there is no link to the results of the following interviews and surveys. Inquires are answered gladly via email: [stroebele.j@gmail.com](stroebele.j@gmail.com)._
@@ -28,9 +27,7 @@ _The collected results from the research were gathered and categorized using mod
 * **Mandatory**: insert "arrows that point down" next to umbrella terms to indicate that more content can be expandable
 * **Mandatory**: allow to register multiple exams simultaneously via checkboxes
 
-# 4. Information Architecture
-
-# 5. Design Concept
-# 5.1. Typography
-# 5.2. Colours
-# 5.3. Design Style
+# 4. Design Concept
+# 4.1. Typography
+# 4.2. Colours
+# 4.3. Design Style
