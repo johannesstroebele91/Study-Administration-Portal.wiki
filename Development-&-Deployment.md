@@ -10,11 +10,11 @@
 7. Setup netlify.toml file for deploying application
 8. Create dist directory for deployment on Netlify
 9. Create scr directory for code
-10. Create api.js file in src directory for
-   1. Bringing in express and serverless-http package
-   2. Creating a express app instance 
-   3, Adding a handler function for enabling executable to run
-   3. Setting up a router 
+10. Create api.js file in src directory for:
+    1. Bringing in express and serverless-http package
+    2. Creating a express app instance 
+    3. Adding a handler function for enabling executable to run
+    4. Setting up a router 
 11. Adding start and build scripts to the package.json for running app locally and building it for production
 12. The app can be run locally using "npm start" (open in browser http://localhost:9000/.netlify/functions/api)
 13. The deployed app can be visited here: 
