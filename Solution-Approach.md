@@ -1,7 +1,7 @@
 _The approach to create the responsive web application will stated below. The overall [milestones](https://github.com/johannesstroebele91/ExamRegistration/milestones) were created and assigned to the respective tasks._
 
-1. User research: interviews for the course Interactive Media, a survey for the course Mobile Media, and a few articles will be studied for gaining deeper insights into the user needs
-2. Design Concept: typography, colours, and the design style will be specified among others
-3. Design Mockup: a low fidelity design mockup will be created using Balsamiq and presented at the interim presentation (the purpose is not to create a picture-perfect design, but for building the application)
-4. Development: the web application will be developed using HTML5, CSS3, JavaScript, Bootstrap (the mentioned framework will be used, because it enables a fast creation of responsive layouts, provides many prebuild components, and is easy to customize). The required data for the exam lists will be mocked using a JSON-file.  
-5. Finalization: a presentation will be prepared and given to show the findings and implications of this project
+1.	Research (11.06.2020): identify user needs, specify the technology stack, and create project goals
+2.	Concept (24.06.2020): create a low-fidelity design mockup with Balsamiq and a first technical prototype using HTML, CSS, JavaScript, and Bootstrap, and show the results at the interim presentation
+3.	Minimal solution (08.07.2020): set up an Express backend (routing, necessary packages, HTTP server) and a minimal HTML, CSS, Javascript, and Bootstrap frontend and deploy the application via Heroku
+4.	Final solution (22.07.2020): finalize the frontend with HTML, CSS, JavaScript, jQuery, Bootstrap, and Chart.js, deploy the application, and show the solution at the final presentation
+5.	Project book (09.08.2020): create a documentation about the application, the findings, and the next steps and hand it in via Moodle
