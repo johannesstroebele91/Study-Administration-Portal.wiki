@@ -1,4 +1,4 @@
-Welcome to the ExamRegistration wiki. The information can be found in the sidebar on the right.
+Welcome to the wiki. All of the documentation about the redesigned HdM Study Administration Portal can be found in the following sections:
 
 1. [Home](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki)
 2. [Problem Statement](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/Problem-Statement)
