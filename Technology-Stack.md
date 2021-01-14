@@ -1,7 +1,7 @@
 # 1. Overall
 The technology for the application can be seen in figure 5. The users are Information Design Students (Azevedo, 2018). The web application is accessible via the URL: https://hdm-study-administration.herokuapp.com/. Apart from that, the stored code, the project’s tasks, and the documentation can be found on this GitHub repository: https://github.com/johannesstroebele91/HdM_StudyAdministration/. The technology stack was separated into frontend and backend for making it easier to understand.
 
-![image](https://user-images.githubusercontent.com/33202527/89467374-bcfc0580-d775-11ea-8760-4818ab4285f3.png)
+![image](https://user-images.githubusercontent.com/33202527/104625848-7f40c880-5695-11eb-9215-34d7c8acee5d.png)
 
 # 2. Frontend Stack
 The frontend consists of HTML5, CSS3, JavaScript, jQuery 3.5.1, Chart.js 2.9.3, and Bootstrap 4.5.0. For HTML5 there is practically no alternative, therefore it was used. Instead of CSS3, a CSS pre-processor such as SASS could be used. They would provide additional features such as variables, mathematical functions, or nesting (IONOS, 2018). However, due to the course requirements, the choice was CSS3.
