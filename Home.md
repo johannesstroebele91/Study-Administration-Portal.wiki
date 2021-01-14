@@ -1,4 +1,4 @@
-Welcome to the wiki. All of the documentation about the redesigned HdM Study Administration Portal can be found in the following sections:
+The documentation about the redesigned HdM Study Administration Portal can be here:
 
 1. [Home](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki)
 2. [Problem Statement](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/Problem-Statement)
