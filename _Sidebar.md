@@ -7,3 +7,4 @@
 7. [Development](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/Development)
 8. [Application](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/Application)
 9. [Conclusion](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/Conclusion)
+10. [References](https://github.com/johannesstroebele91/HdM_StudyAdministration/wiki/References)
