@@ -1,3 +1,8 @@
+**Table of Contents**
+- [1. Overall](#1-overall)
+- [2. Frontend Stack](#2-frontend-stack)
+- [3. Backend Stack](#3-backend-stack)
+
 # 1. Overall
 The technology for the application can be seen in figure 5. The users are Information Design Students (Azevedo, 2018). The web application is accessible via the URL: https://hdm-study-administration.herokuapp.com/. Apart from that, the stored code, the project’s tasks, and the documentation can be found on this GitHub repository: https://github.com/johannesstroebele91/HdM_StudyAdministration/. The technology stack was separated into frontend and backend for making it easier to understand.
 
