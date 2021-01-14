@@ -1,3 +1,14 @@
+**Table of Contents**
+- [1. Code Overview](#1-code-overview)
+- [2. Frontend](#2-frontend)
+  * [2.1. Overall page structure](#21-overall-page-structure)
+  * [2.2. Components](#22-components)
+  * [2.3. Responsive Layout](#23-responsive-layout)
+- [3.    Backend](#3----backend)
+  * [3.1. Express Configuration](#31-express-configuration)
+  * [3.2. Starting the Node.js application](#32-starting-the-nodejs-application)
+- [4. Deployment](#4-deployment)
+
 # 1. Code Overview
 A short explanation of each directory and important files of GitHub repository are listed below (https://github.com/johannesstroebele91/HdM_StudyAdministration): 
 
