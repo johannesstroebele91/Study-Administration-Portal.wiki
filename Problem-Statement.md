@@ -1,3 +1,7 @@
+**Table of Contents**
+- [1. Relevance](#1-relevance)
+- [2. Target group](#2-target-group)
+
 # 1. Relevance
 Today, students at the Stuttgart Media University face several challenges registering their exams via the student portal “Selbstbedienungsfunktionen”. Most importantly, the exams’ page is difficult to view and use on mobile devices, the page’s structure, as well as its usability, needs to be improved. 
 
