@@ -1,3 +1,12 @@
+**Table of Contents**
+- [1. Website Access](#1-website-access)
+- [2. Login Page](#2-login-page)
+- [3. Dashboard Page](#3-dashboard-page)
+- [4. Exams Page](#4-exams-page)
+  * [4.1 Deregister Courses](#41-deregister-courses)
+  * [4.2. Enroll in Courses](#42-enroll-in-courses)
+
+
 # 1. Website Access
 The different pages of the running web application are explained below. Only, the login, dashboard, and exams page were implemented due to the limited scope. The pages differ from the design mockup because improvements were made during the development. The web application can be accessed via the following link using the test email “admin@gmail.com” and test password “password”:
 
