@@ -79,3 +79,8 @@ HTML path.
 
 ## 3.2. Starting the Node.js application
 The application can be started by navigating into the public directory and executing the command “$ node app.js” or via npm “run” using the “scripts” property “start: node app.js” in the “package.json”.
+
+# 4. Deployment
+The code for this web application was developed, versioned, and managed using Git. A GitHub repository was used for storing the application code online.
+
+Heroku is used for the deployment of the Node.js application, as stated before (Heroku, 2020a). First, the Heroku app needed to be connected with GitHub repository. This enables Heroku to automatically build and release if new changes are pushed to the GitHub master branch (Heroku, 2020b). Second, the application was deployed on the Linux containers of Heroku. Lastly, the web application will be accessible via the Internet, if the build was successful.
