@@ -5,7 +5,7 @@ The challenges were identified during interviews with Information Design student
 
 The results of this research should be viewed with reservations. The interviews are rather insignificant because of the small sample size of seven. The surveys are more significant due to their sample size of 37. Still, the sample size should be at least 356, because the student population at the Stuttgart Media University is approximately 4800, as the annual report shows (Stuttgart Media University, 2018). This sample size was calculated with a 95% standard confidence level and 5% standard error margin.
 
-![image](https://user-images.githubusercontent.com/33202527/104625574-2bce7a80-5695-11eb-8f68-45cc9af0c55a.png)
+![image](https://user-images.githubusercontent.com/33202527/104625667-456fc200-5695-11eb-8a94-930facafcbc7.png)
 
 The survey (Survey during Mobile Media, 2020) revealed the following results: Nearly 95% of the Information Design students use either a Desktop-PC or a laptop for registering exams (see figure 3). This may indicate that they do not want to use smaller devices or that the page may need major improvements. The latter suggestion is supported by the answers of the participants to another survey question.
 
